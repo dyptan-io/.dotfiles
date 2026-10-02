@@ -1,4 +1,5 @@
 {
+  "includeCoAuthoredBy": false,
   "permissions": {
     "allow": [
       "Bash(rtk *)",
@@ -23,6 +24,11 @@
     "rust-analyzer-lsp@claude-plugins-official": true
   },
   "effortLevel": "low",
+  "modelSettings": {
+    "claude-sonnet-5": {
+      "effortLevel": "high"
+    }
+  },
   "awaySummaryEnabled": false,
   "askUserQuestionTimeout": "10m",
   "tui": "fullscreen",
